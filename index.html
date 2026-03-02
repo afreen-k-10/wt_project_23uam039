@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Airbnb Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Airbnb_Logo_Bélo.svg" class="logo">
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search destinations">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+    <section class="categories">
+        <button class="cat-btn" data-category="all">All</button>
+        <button class="cat-btn" data-category="beach">Beach</button>
+        <button class="cat-btn" data-category="mountain">Mountains</button>
+        <button class="cat-btn" data-category="cabin">Cabins</button>
+        <button class="cat-btn" data-category="city">City</button>
+    </section>
+    <p id="noResults" style="display:none; text-align:center; font-size:20px; margin-top:20px; color:gray;">
+        No results found~
+    </p>
+<section class="cards">
+    <div class="card" data-category="beach">
+        <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2" alt="Beach House">
+        <h3>Beautiful Beach House</h3>
+        <p>₹3,500 / night</p>
+    </div>
+    <div class="card" data-category="mountain">
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Mountain House">
+    <h3>Mountain Retreat</h3>
+    <p>₹5,600 / night</p>
+</div>
+<div class="card" data-category="cabin">
+    <img src="https://images.unsplash.com/photo-1542718610-a1d656d1884c" alt="Forest Cabin House">
+    <h3>Cozy Forest Cabin</h3>
+    <p>₹4,500 / night</p>
+</div>
+<div class="card" data-category="city">
+    <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118" alt="Modern City Apartment">
+    <h3>Modern City Apartment</h3>
+    <p>₹6,000 / night</p>
+</div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
